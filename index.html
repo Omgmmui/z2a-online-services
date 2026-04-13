@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z to A Online Services - All Digital Services in One Place</title>
+    <meta name="description" content="Z to A Online Services provides government certificate applications, travel bookings, and utility payments. Apply for PAN, Aadhaar, certificates, and more.">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/" class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span>Z to A</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="/" class="active">Home</a>
+                    <a href="/services">Services</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="/login" class="btn btn-primary btn-sm">Login</a>
+                </div>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>✦</span>
+                    <span>Premium Digital Services</span>
+                </div>
+                <h1>All Online Services <span style="color: var(--gold);">in One Place</span></h1>
+                <p>Apply for government certificates, book flights, hotels, trains & pay utility bills — all from one convenient platform. Fast, secure & trusted by 50,000+ customers.</p>
+                <div class="hero-buttons">
+                    <a href="/services" class="btn btn-accent btn-lg">Explore Services</a>
+                    <a href="/contact" class="btn btn-white btn-lg">Contact Us</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <h3>50K+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>14+</h3>
+                        <p>Services</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>24/7</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>99%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section quick-services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quick Access</h2>
+                <p>Access your most needed services instantly</p>
+            </div>
+            <div class="quick-services-grid">
+                <div class="quick-service-card" onclick="navigateTo('Flight Booking')">
+                    <div class="quick-service-icon">✈️</div>
+                    <h4>Flights</h4>
+                </div>
+                <div class="quick-service-card" onclick="navigateTo('Hotel Booking')">
+                    <div class="quick-service-icon">🏨</div>
+                    <h4>Hotels</h4>
+                </div>
+                <div class="quick-service-card" onclick="navigateTo('Train Booking')">
+                    <div class="quick-service-icon">🚂</div>
+                    <h4>Trains</h4>
+                </div>
+                <div class="quick-service-card" onclick="navigateTo('PAN Card')">
+                    <div class="quick-service-icon">🪪</div>
+                    <h4>PAN Card</h4>
+                </div>
+                <div class="quick-service-card" onclick="navigateTo('Income Certificate')">
+                    <div class="quick-service-icon">📄</div>
+                    <h4>Income Cert.</h4>
+                </div>
+                <div class="quick-service-card" onclick="navigateTo('Electricity Bill')">
+                    <div class="quick-service-icon">⚡</div>
+                    <h4>Electricity</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive digital solutions for all your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Flight Booking</h3>
+                    <p>Book domestic and international flights at best prices with instant confirmation.</p>
+                    <div class="service-price">From ₹500</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Flight Booking')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Booking</h3>
+                    <p>Find and book hotels worldwide at competitive rates with free cancellation.</p>
+                    <div class="service-price">From ₹800</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Hotel Booking')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚂</div>
+                    <h3>Train Booking</h3>
+                    <p>Book IRCTC train tickets instantly with seat availability and Tatkal booking.</p>
+                    <div class="service-price">From ₹200</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Train Booking')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚌</div>
+                    <h3>Bus Booking</h3>
+                    <p>Book bus tickets across India with multiple operators and routes.</p>
+                    <div class="service-price">From ₹150</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Bus Booking')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪪</div>
+                    <h3>PAN Card</h3>
+                    <p>Apply for new PAN card, corrections, and duplicate PAN card services.</p>
+                    <div class="service-price">₹120</div>
+                    <button class="btn btn-primary" onclick="navigateTo('PAN Card')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3>Income Certificate</h3>
+                    <p>Apply for income certificate for government schemes and loans.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Income Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💑</div>
+                    <h3>Marriage Certificate</h3>
+                    <p>Apply for marriage certificate for legal purposes.</p>
+                    <div class="service-price">₹100</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Marriage Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Birth Certificate</h3>
+                    <p>Apply for birth certificate for school admission and legal work.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Birth Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🆔</div>
+                    <h3>Aadhaar Services</h3>
+                    <p>Aadhaar enrollment, update, and verification services.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Aadhaar Services')">Apply Now</button>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="/services" class="btn btn-secondary btn-lg">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>50,000+</h3>
+                    <p>Customers Served</p>
+                </div>
+                <div class="stat-item">
+                    <h3>14+</h3>
+                    <p>Services Offered</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Customer Support</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99%</h3>
+                    <p>Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Real feedback from our valued customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">RK</div>
+                        <div class="testimonial-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Income Certificate</p>
+                        </div>
+                    </div>
+                    <p>"Very efficient service! Got my income certificate within 3 days. The team was very helpful throughout the process."</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">PS</div>
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Flight Booking</p>
+                        </div>
+                    </div>
+                    <p>"Best platform for flight bookings. Got great deals and instant confirmation. Will definitely use again!"</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">AP</div>
+                        <div class="testimonial-info">
+                            <h4>Amit Patel</h4>
+                            <p>PAN Card</p>
+                        </div>
+                    </div>
+                    <p>"Applied for PAN card through Z to A. The process was smooth and I received my card on time."</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Ready to Get Started?</h2>
+                <p>Join thousands of satisfied customers who trust us with their online service needs.</p>
+                <a href="/services" class="btn btn-lg">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">⚡</div>
+                        <span>Z to A</span>
+                    </a>
+                    <p>Your one-stop destination for all online services. We make it easy to access government services, book travel, and pay utility bills.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a href="#">📸</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/services">Flight Booking</a></li>
+                        <li><a href="/services">Hotel Booking</a></li>
+                        <li><a href="/services">Train Booking</a></li>
+                        <li><a href="/services">PAN Card</a></li>
+                        <li><a href="/services">Certificates</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><span>📍</span> Hyderabad, Telangana</li>
+                        <li><span>📞</span> +91 9010810076</li>
+                        <li><span>📧</span> info@z2aonline.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Z to A Online Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919010810076" class="whatsapp-float" target="_blank">
+        <span>💬</span>
+        <span>Chat on WhatsApp</span>
+    </a>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

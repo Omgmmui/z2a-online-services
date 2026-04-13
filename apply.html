@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Z to A Online Services</title>
+    <meta name="description" content="Apply for services - government certificates, travel bookings, and utility payments.">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/" class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span>Z to A</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/services">Services</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="/login" class="btn btn-primary btn-sm">Login</a>
+                </div>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <section class="apply-section">
+        <div class="apply-container">
+            <div class="apply-header">
+                <h2>Service Application</h2>
+                <p>Fill in the details below to apply for the service</p>
+            </div>
+            <form id="applyForm" class="apply-form form-group">
+                <div class="form-group">
+                    <label for="serviceType">Service Type</label>
+                    <select id="serviceType" name="serviceType" required>
+                        <option value="">Select a service</option>
+                        <option value="Flight Booking">Flight Booking</option>
+                        <option value="Hotel Booking">Hotel Booking</option>
+                        <option value="Train Booking">Train Booking</option>
+                        <option value="Bus Booking">Bus Booking</option>
+                        <option value="Income Certificate">Income Certificate</option>
+                        <option value="Marriage Certificate">Marriage Certificate</option>
+                        <option value="Birth Certificate">Birth Certificate</option>
+                        <option value="PAN Card">PAN Card</option>
+                        <option value="Aadhaar Services">Aadhaar Services</option>
+                        <option value="Electricity Bill">Electricity Bill</option>
+                        <option value="Water Bill">Water Bill</option>
+                        <option value="Gas Bill">Gas Bill</option>
+                        <option value="Mobile Recharge">Mobile Recharge</option>
+                        <option value="DTH Recharge">DTH Recharge</option>
+                    </select>
+                </div>
+                <input type="hidden" id="serviceName" name="serviceName">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                </div>
+                <div id="aadharField" class="form-group" style="display: none;">
+                    <label for="aadhar">Aadhaar Number</label>
+                    <input type="text" id="aadhar" name="aadhar" placeholder="Enter Aadhaar number">
+                </div>
+                <div id="travelFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="from">From Location</label>
+                        <input type="text" id="from" name="from" placeholder="Departure city">
+                    </div>
+                    <div class="form-group">
+                        <label for="to">To Location</label>
+                        <input type="text" id="to" name="to" placeholder="Destination city">
+                    </div>
+                    <div class="form-group">
+                        <label for="travelDate">Travel Date</label>
+                        <input type="date" id="travelDate" name="travelDate">
+                    </div>
+                </div>
+                <div id="certificateFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" placeholder="Enter your address"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Date of Birth / Marriage Date</label>
+                        <input type="date" id="dob" name="dob">
+                    </div>
+                </div>
+                <div id="billFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="consumerNumber">Consumer Number</label>
+                        <input type="text" id="consumerNumber" name="consumerNumber" placeholder="Enter consumer number">
+                    </div>
+                    <div class="form-group">
+                        <label for="amount">Bill Amount</label>
+                        <input type="number" id="amount" name="amount" placeholder="Enter amount">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="remarks">Additional Remarks</label>
+                    <textarea id="remarks" name="remarks" placeholder="Any additional information"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Document Upload (Optional)</label>
+                    <input type="file" style="padding: 12px;" accept=".pdf,.jpg,.jpeg,.png">
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <a href="https://wa.me/919010810076" class="whatsapp-float" target="_blank">
+        <span>💬</span>
+        <span>Chat on WhatsApp</span>
+    </a>
+
+    <script src="/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceType = document.getElementById('serviceType');
+            const travelFields = document.getElementById('travelFields');
+            const certificateFields = document.getElementById('certificateFields');
+            const billFields = document.getElementById('billFields');
+            const aadharField = document.getElementById('aadharField');
+
+            serviceType.addEventListener('change', function() {
+                const value = this.value;
+                travelFields.style.display = 'none';
+                certificateFields.style.display = 'none';
+                billFields.style.display = 'none';
+                aadharField.style.display = 'none';
+
+                if (['Flight Booking', 'Hotel Booking', 'Train Booking', 'Bus Booking'].includes(value)) {
+                    travelFields.style.display = 'block';
+                } else if (['Income Certificate', 'Marriage Certificate', 'Birth Certificate'].includes(value)) {
+                    certificateFields.style.display = 'block';
+                    aadharField.style.display = 'block';
+                } else if (['Electricity Bill', 'Water Bill', 'Gas Bill'].includes(value)) {
+                    billFields.style.display = 'block';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

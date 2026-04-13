@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Z to A Online Services</title>
+    <meta name="description" content="Browse all our services including travel bookings, government certificates, and utility payments.">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/" class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span>Z to A</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/services" class="active">Services</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="/login" class="btn btn-primary btn-sm">Login</a>
+                </div>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive digital solutions for all your needs - from travel bookings to government certificates</p>
+        </div>
+    </section>
+
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="services-filter">
+                <button class="filter-btn active" data-filter="all">All Services</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+                <button class="filter-btn" data-filter="government">Government</button>
+                <button class="filter-btn" data-filter="utilities">Utilities</button>
+            </div>
+            <div class="services-grid">
+                <div class="service-card service-card-filter" data-category="travel">
+                    <div class="service-icon">✈️</div>
+                    <h3>Flight Booking</h3>
+                    <p>Book domestic and international flights at best prices with instant confirmation.</p>
+                    <div class="service-price">From ₹500</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Flight Booking')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="travel">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Booking</h3>
+                    <p>Find and book hotels worldwide at competitive rates with free cancellation.</p>
+                    <div class="service-price">From ₹800</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Hotel Booking')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="travel">
+                    <div class="service-icon">🚂</div>
+                    <h3>Train Booking</h3>
+                    <p>Book IRCTC train tickets instantly with seat availability and Tatkal booking.</p>
+                    <div class="service-price">From ₹200</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Train Booking')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="travel">
+                    <div class="service-icon">🚌</div>
+                    <h3>Bus Booking</h3>
+                    <p>Book bus tickets across India with multiple operators and routes.</p>
+                    <div class="service-price">From ₹150</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Bus Booking')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="government">
+                    <div class="service-icon">🪪</div>
+                    <h3>PAN Card</h3>
+                    <p>Apply for new PAN card, corrections, and duplicate PAN card services.</p>
+                    <div class="service-price">₹120</div>
+                    <button class="btn btn-primary" onclick="navigateTo('PAN Card')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="government">
+                    <div class="service-icon">📄</div>
+                    <h3>Income Certificate</h3>
+                    <p>Apply for income certificate for government schemes and loans.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Income Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="government">
+                    <div class="service-icon">💑</div>
+                    <h3>Marriage Certificate</h3>
+                    <p>Apply for marriage certificate for legal purposes.</p>
+                    <div class="service-price">₹100</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Marriage Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="government">
+                    <div class="service-icon">👶</div>
+                    <h3>Birth Certificate</h3>
+                    <p>Apply for birth certificate for school admission and legal work.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Birth Certificate')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="government">
+                    <div class="service-icon">🆔</div>
+                    <h3>Aadhaar Services</h3>
+                    <p>Aadhaar enrollment, update, and verification services.</p>
+                    <div class="service-price">₹50</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Aadhaar Services')">Apply Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="utilities">
+                    <div class="service-icon">⚡</div>
+                    <h3>Electricity Bill</h3>
+                    <p>Pay electricity bills for all state boards online.</p>
+                    <div class="service-price">No fee</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Electricity Bill')">Pay Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="utilities">
+                    <div class="service-icon">💧</div>
+                    <h3>Water Bill</h3>
+                    <p>Pay water bills online with instant receipt.</p>
+                    <div class="service-price">No fee</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Water Bill')">Pay Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="utilities">
+                    <div class="service-icon">🔥</div>
+                    <h3>Gas Bill</h3>
+                    <p>Pay gas bills for PNG and LPG connections.</p>
+                    <div class="service-price">No fee</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Gas Bill')">Pay Now</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="utilities">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Recharge</h3>
+                    <p>Recharge mobile online for all operators.</p>
+                    <div class="service-price">No fee</div>
+                    <button class="btn btn-primary" onclick="navigateTo('Mobile Recharge')">Recharge</button>
+                </div>
+                <div class="service-card service-card-filter" data-category="utilities">
+                    <div class="service-icon">📺</div>
+                    <h3>DTH Recharge</h3>
+                    <p>Recharge DTH services for all channels.</p>
+                    <div class="service-price">No fee</div>
+                    <button class="btn btn-primary" onclick="navigateTo('DTH Recharge')">Recharge</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Need Help Choosing?</h2>
+                <p>Our team is here to help you find the right service for your needs.</p>
+                <a href="/contact" class="btn btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">⚡</div>
+                        <span>Z to A</span>
+                    </a>
+                    <p>Your one-stop destination for all online services.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a href="#">📸</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/services">Flight Booking</a></li>
+                        <li><a href="/services">Hotel Booking</a></li>
+                        <li><a href="/services">Train Booking</a></li>
+                        <li><a href="/services">PAN Card</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><span>📍</span> Hyderabad, Telangana</li>
+                        <li><span>📞</span> +91 9010810076</li>
+                        <li><span>📧</span> info@z2aonline.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Z to A Online Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919010810076" class="whatsapp-float" target="_blank">
+        <span>💬</span>
+        <span>Chat on WhatsApp</span>
+    </a>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

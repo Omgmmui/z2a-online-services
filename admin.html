@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Z to A Online Services</title>
+    <meta name="description" content="Admin dashboard to manage service requests.">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/" class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span>Z to A</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/services">Services</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                    <a href="/admin" class="active">Admin</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="/" class="btn btn-outline btn-sm">Logout</a>
+                </div>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/admin">Admin</a>
+    </nav>
+
+    <section class="admin-section">
+        <div class="admin-container">
+            <div class="admin-header">
+                <h2>Admin Dashboard</h2>
+                <a href="/login" class="btn btn-outline">Logout</a>
+            </div>
+            <div class="admin-stats">
+                <div class="admin-stat-card">
+                    <h4>Total Requests</h4>
+                    <h3>0</h3>
+                </div>
+                <div class="admin-stat-card pending">
+                    <h4>Pending</h4>
+                    <h3>0</h3>
+                </div>
+                <div class="admin-stat-card approved">
+                    <h4>Approved</h4>
+                    <h3>0</h3>
+                </div>
+                <div class="admin-stat-card rejected">
+                    <h4>Rejected</h4>
+                    <h3>0</h3>
+                </div>
+            </div>
+            <div class="requests-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Service</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="9" style="text-align: center; padding: 40px;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
